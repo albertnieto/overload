@@ -1,0 +1,14 @@
+# build output
+/dist/
+/ol
+
+# test and profiling output
+*.test
+*.out
+*.prof
+coverage.*
+
+# editors and OS
+.DS_Store
+.idea/
+.vscode/
