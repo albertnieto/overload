@@ -1,0 +1,16 @@
+ol  cpu 49%  ram 28.0/36G  gpu 100% mem 13.7G  load 22.37 34.21 30.41   03:04:05
+
+cpu
+    99.7  █████████▉   33175  train                                             
+    49.4  ████▉          595  epsext                                            
+    14.8  █▍            1223  renderer                                          
+
+ram
+    1.8G  ████████      1223  renderer                                          
+    214M  ▉             8999  idle gpu client                                   
+    141M  ▌             9058  cwm_closure                                       
+
+gpu  Apple M3 Pro · 18 cores · % now · total gpu time
+    16.1  █▌            9058    2.0h  cwm_closure                               
+     3.2  ▎              428      2m  WindowServer                              
+       ·                8999      7m  idle gpu client                           

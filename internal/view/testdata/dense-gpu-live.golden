@@ -1,0 +1,20 @@
+ol  cpu 49%  ram 28.0/36G  gpu 100% mem 13.7G  load 22.37 34.21 30.41   03:04:05
+cpu ▁▁▁▁▂▂▂▂▃▃▃▄▄▄▄▅▅▅▅▆▆▆▇▇▇▇████ 30s
+
+  CPU%    RAM  GPU%  GPU·T  WHAT                                             PID
+   0.3   141M  16.1   2.0h  cwm_closure                                     9058
+  12.9    77M   3.2     2m  WindowServer                                     428
+   4.6   214M     ·     7m  idle gpu client                                 8999
+
+
+
+
+
+
+
+
+
+
+
+
+c r g a  metric · s style · q quit

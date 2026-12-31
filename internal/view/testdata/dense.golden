@@ -1,0 +1,9 @@
+ol  cpu 49%  ram 28.0/36G  gpu 100% mem 13.7G  load 22.37 34.21 30.41   03:04:05
+
+  CPU%    RAM  GPU%  WHAT                                                    PID
+  99.7    42M     ·  train                                                 33175
+  49.4    16M     ·  epsext                                                  595
+  14.8   1.8G     ·  renderer                                               1223
+  12.9    77M   3.2  WindowServer                                            428
+   4.6   214M     ·  idle gpu client                                        8999
+   0.3   141M  16.1  cwm_closure                                            9058
